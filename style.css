@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #222;
+  background: #fff;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #e9f8ef;
+}
+.logo {
+  font-weight: bold;
+  font-size: 28px;
+  color: #009e60;
+}
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+.navbar a {
+  text-decoration: none;
+  color: #333;
+}
+.navbar a.active {
+  color: #020806;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+  background: #f5fdf8;
+}
+.hero-text {
+  max-width: 500px;
+}
+.hero-text h1 {
+  font-size: 50px;
+  color: #222;
+  letter-spacing: normal;
+}
+.hero-text p {
+  margin: 20px 0;
+}
+.btn {
+  background: #00a651;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+}
+.hero-img {
+  position: relative;
+}
+.hero-img img {
+  width: 400px;
+  border-radius: 20px;
+}
+.tag, .rating {
+  position: absolute;
+  background: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+.tag { top: 20px; right: 20px; }
+.rating { bottom: 20px; left: 20px; }
+
+.Brand-logo{
+position: absolute;
+  background: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+ 
+}
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  padding: 50px 0;
+  background: #fff;
+}
+.feature i {
+  color: #00a651;   /* green */
+}
+
+.feature h3 { color: #009e60; }
+
+/* Healthy Food Section*/
+.healthy {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 80px;
+  background: #f5fdf8;
+}
+.healthy-text .h2{
+  width: 537px;
+}
+.healthy .h3{
+ margin-top: 20px;
+  list-style: none;
+  margin-left: 80px; 
+
+}
+.healthy-text ul {
+  margin-top: 20px;
+  list-style: none;
+  margin-left: 80px;
+}
+.healthy-text ul li::before {
+  content: "✔️ ";
+}
+
+/*Our Stars */
+.stars{
+  width: 1230px;
+  height: 608px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 80px;
+  background: none;
+}
+.stars .Ours{
+  margin-top: 20px;
+  font-size: 20px;
+
+  
+}
+.stars .h2{
+  font-size: 20px;
+  margin-top: 20px 0;
+  line-height: 1.6;
+  color: #707070;
+}
+
+.numbers {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+  margin-top: 20px;
+  list-style: none;
+  margin-left: 80px;
+  color: #009e60;
+}
+
+
+.stars.btn {
+  display: inline-block;
+  background: #19a463;
+  color: #fff;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.vegy-food {
+  margin-top: 20px;
+  width: 1230px;
+  border-radius: 20px;
+}
+
+
+/* Our Featurs Variety */
+.variety {
+  text-align: center;
+  padding: 80px;
+  width: 1170px;
+  height: 766px;
+}
+.variety.h2{
+  text-size-adjust: 80px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 4fr);
+  gap: 0px;
+  margin-top: 20px;
+  margin-left: 135px;
+}
+.grid img {
+  width: 90%;
+  border-radius: 0px;
+}
+
+/* Products */
+.products {
+  text-align: center;
+  padding: 80px;
+}
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+.card {
+  background: none;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  padding: 20px;
+}
+.card img {
+  width: 180px;
+  border-radius: 50%;
+}
+.btn-sm {
+  display: inline-block;
+  margin-top: 10px;
+  background: #00a651;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+
+/* Footer */
+.footer-cta {
+  background: url("veggie-bg.jpg") center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.footer-cta .btn { 
+  display: inline-block;  
+  margin-bottom: -20px;
+  background: #00a651;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px;
+  background: #f9f9f9;
+}
+.footer-bottom h2 {
+  color: #051d13;
+  font-size: 20px;
+}
+.footer-bottom h3 {
+  color: #009e60;
+  font-size: 30px;
+}
+.footer-bottom form {
+  margin-top: 10px;
+}
+.footer-bottom input {
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+.footer-bottom button {
+  padding: 8px 12px;
+  border: none;
+  background: #00a651;
+  color: #fff;
+}
+.copyright {
+  text-align: center;
+  padding: 10px;
+  background: #e9f8ef;
+  font-size: 14px;
+}
